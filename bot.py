@@ -22,4 +22,4 @@ intents = discord.Intents.default()
 intents.message_content = True
 
 client = MyClient(intents=intents)
-client.run('MTQxNDUzNzA4NzA0MjA2MDI5OA.GFlsk7.pG4_VcgiNJSsighQ6svZGV13UKW1RMkGl7PovU') # Replace with your own token.
+client.run('My_token') # Replace with your own token.
